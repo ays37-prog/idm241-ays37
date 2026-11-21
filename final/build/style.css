@@ -1,0 +1,852 @@
+/* MAKES ELEMENT SIZING MORE PREDICTABLE */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* PAGE DEFAULTS */
+
+body {
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #111111;
+
+    background-color: #ffffff;
+}
+
+
+/* MARSHALLS BLUE */
+
+:root {
+    --marshalls-blue: #003bd1;
+    --marshalls-light-blue: #cfe0ff;
+}
+
+
+/* TOP NAVIGATION BAR */
+
+.navbar {
+    width: 100%;
+
+    min-height: 90px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 5%;
+
+    background-color: white;
+
+    border-bottom: 1px solid #e3e3e3;
+
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+
+/* SIMPLE MARSHALLS TEXT PLACEHOLDER */
+
+/* HOLDS THE MARSHALLS LOGO IN THE NAVIGATION */
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+
+    text-decoration: none;
+}
+
+
+/* CONTROLS THE SIZE OF THE MARSHALLS LOGO */
+
+.nav-logo {
+    display: block;
+
+    width: 170px;
+    height: auto;
+}
+
+
+/* HOLDS FAVORITES AND BAG ON RIGHT SIDE */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+
+    gap: 35px;
+}
+
+
+/* EACH NAVIGATION ACTION */
+
+.nav-item {
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    color: #111111;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+/* NAVIGATION ICON SIZE */
+
+.nav-icon {
+    width: 30px;
+    height: 30px;
+}
+
+
+/* NAVIGATION HEART */
+
+.nav-heart-icon path {
+    fill: white;
+
+    stroke: var(--marshalls-blue);
+    stroke-width: 8;
+
+    stroke-linejoin: round;
+}
+
+
+/* MAKES BOTH NAVIGATION BUTTONS CLICKABLE */
+
+.nav-page-button {
+    cursor: pointer;
+}
+
+
+
+/* MAKES ONLY THE ICON ANIMATE INSTEAD OF THE TEXT AND COUNTER */
+
+.nav-page-button .nav-icon {
+    transform: scale(1);
+
+    transform-origin: center;
+
+    transition:
+        transform 0.2s ease;
+}
+
+
+
+/* HOVER MAKES THE HEART OR BAG SLIGHTLY LARGER */
+
+.nav-page-button:hover .nav-icon {
+    transform: scale(1.18);
+}
+
+
+
+/* CLICK CLASS STARTS THE NAVIGATION ICON BOUNCE */
+
+.nav-page-button.nav-clicked .nav-icon {
+    animation:
+        navIconBounce
+        0.45s
+        cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+
+/* MAKES THE HEART OR BAG POP OUT AND SETTLE BACK DOWN */
+
+@keyframes navIconBounce {
+
+    0% {
+        transform: scale(1.18);
+    }
+
+    35% {
+        transform: scale(1.4);
+    }
+
+    65% {
+        transform: scale(0.92);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+
+/* NAVIGATION BAG */
+
+.bag-icon {
+    fill: none;
+
+    stroke: var(--marshalls-blue);
+    stroke-width: 4;
+
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+
+/* BLUE NUMBER NEXT TO NAVIGATION ITEMS */
+
+.nav-count {
+    color: var(--marshalls-blue);
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+/* MAIN PAGE WIDTH */
+
+.page-content {
+    width: min(1500px, 94%);
+
+    margin: 0 auto;
+
+    padding: 55px 0 80px;
+}
+
+
+/* NEW IN HEADING */
+
+.page-content > h1 {
+    margin: 0 0 35px;
+
+    font-size: 32px;
+}
+
+
+/* SIX-COLUMN PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    gap: 18px;
+
+    align-items: stretch;
+}
+
+
+/* INDIVIDUAL PRODUCT CARD */
+
+.product-card {
+    position: relative;
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 18px;
+
+    background-color: white;
+
+    border: 1px solid #eeeeee;
+    border-radius: 24px;
+
+    box-shadow:
+        0 7px 22px rgba(0, 0, 0, 0.10);
+}
+
+
+/* ROUND FAVORITE BUTTON IN TOP-RIGHT OF CARD */
+
+.favorite-toggle {
+    position: absolute;
+
+    top: 18px;
+    right: 18px;
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 1px solid #dddddd;
+    border-radius: 50%;
+
+    background-color: white;
+
+    cursor: pointer;
+
+    z-index: 5;
+
+    transition:
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* BLUE SHADOW APPEARS AROUND ROUND BUTTON ON HOVER */
+
+.favorite-toggle:hover {
+    box-shadow:
+        0 0 15px rgba(0, 59, 209, 0.28);
+}
+
+
+/* NORMAL HEART INSIDE ROUND BUTTON */
+
+.product-heart {
+    width: 25px;
+    height: 25px;
+
+    overflow: visible;
+}
+
+
+/* EMPTY HEART DEFAULT STATE */
+
+.product-heart path {
+    fill: white;
+
+    stroke: var(--marshalls-blue);
+    stroke-width: 7;
+
+    stroke-linejoin: round;
+
+    transition:
+        fill 0.2s ease,
+        stroke 0.2s ease;
+}
+
+
+/* FILLS HEART BLUE AFTER FAVORITING */
+
+.favorite-toggle.is-favorite .product-heart path {
+    fill: var(--marshalls-blue);
+    stroke: var(--marshalls-blue);
+}
+
+
+/* BOUNCE ANIMATION WHEN FAVORITED */
+
+.favorite-toggle.favorite-pop {
+    animation: favoritePop 0.55s ease;
+}
+
+
+@keyframes favoritePop {
+
+    0% {
+        transform: scale(1);
+    }
+
+    35% {
+        transform: scale(1.22);
+    }
+
+    65% {
+        transform: scale(0.92);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* BROKEN HEART IS HIDDEN NORMALLY */
+
+.favorite-toggle .broken-heart {
+    position: absolute;
+
+    width: 29px;
+    height: 27px;
+
+    display: none;
+
+    overflow: visible;
+}
+
+
+/* COLORS BROKEN HEART PIECES */
+
+.broken-left,
+.broken-right {
+    fill: var(--marshalls-blue);
+}
+
+
+/* HIDES NORMAL HEART WHILE HEARTBREAK IS PLAYING */
+
+.favorite-toggle.is-breaking .product-heart {
+    display: none;
+}
+
+
+/* SHOWS BROKEN HEART WHILE HEARTBREAK IS PLAYING */
+
+.favorite-toggle.is-breaking .broken-heart {
+    display: block;
+}
+
+
+/* LEFT HALF OF HEARTBREAK */
+
+.favorite-toggle.is-breaking .broken-left {
+    transform-origin: center;
+
+    animation:
+        breakLeft
+        1s
+        cubic-bezier(0.22, 1, 0.36, 1)
+        forwards;
+}
+
+
+/* RIGHT HALF OF HEARTBREAK */
+
+.favorite-toggle.is-breaking .broken-right {
+    transform-origin: center;
+
+    animation:
+        breakRight
+        1s
+        cubic-bezier(0.22, 1, 0.36, 1)
+        forwards;
+}
+
+
+/* MOVES LEFT HALF OUTWARD */
+
+@keyframes breakLeft {
+
+    0% {
+        transform:
+            translateX(0)
+            rotate(0deg);
+
+        opacity: 1;
+    }
+
+    75% {
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateX(-10px)
+            rotate(-9deg);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* MOVES RIGHT HALF OUTWARD */
+
+@keyframes breakRight {
+
+    0% {
+        transform:
+            translateX(0)
+            rotate(0deg);
+
+        opacity: 1;
+    }
+
+    75% {
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateX(10px)
+            rotate(9deg);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* FIXED IMAGE AREA KEEPS ALL SIX CARDS ALIGNED */
+
+.product-image-area {
+    height: 220px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 5px 10px;
+}
+
+
+/* MAKES DIFFERENT PRODUCT IMAGES FIT WITHOUT DISTORTION */
+
+.product-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* PRODUCT TEXT AREA */
+
+.product-info {
+    flex-grow: 1;
+
+    padding: 8px 4px 18px;
+}
+
+
+/* PRODUCT NAME */
+
+.product-info h2 {
+    margin: 0 0 5px;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    text-decoration: underline;
+}
+
+
+/* PRODUCT DESCRIPTION PLACEHOLDER */
+
+.product-info p {
+    margin: 0;
+
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+
+/* ADD TO BAG BUTTON */
+
+.bag-button {
+    position: relative;
+
+    width: 100%;
+    height: 44px;
+
+    padding: 0;
+
+    overflow: hidden;
+
+    border: 2px solid var(--marshalls-blue);
+    border-radius: 999px;
+
+    background-color: var(--marshalls-blue);
+
+    cursor: pointer;
+
+    font-family: inherit;
+    font-weight: 700;
+}
+
+
+/* BOTH TEXT STATES OCCUPY THE SAME BUTTON */
+
+.bag-button-layer {
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    transition:
+        transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.25s ease;
+}
+
+
+/* DEFAULT ADD-TO-BAG TEXT */
+
+.add-layer {
+    color: white;
+
+    background-color: var(--marshalls-blue);
+
+    transform: translateX(0);
+}
+
+
+/* REMOVE-FROM-BAG STATE STARTS OFFSCREEN LEFT */
+
+.remove-layer {
+    color: var(--marshalls-blue);
+
+    background-color: var(--marshalls-light-blue);
+
+    transform: translateX(-100%);
+}
+
+
+/* ARROW IS HIDDEN UNTIL HOVER */
+
+.button-arrow {
+    display: inline-block;
+
+    width: 0;
+
+    opacity: 0;
+
+    overflow: hidden;
+
+    transform: translateX(-10px);
+
+    transition:
+        width 0.2s ease,
+        opacity 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* DEFAULT BUTTON HOVER PUSHES CONTENT SLIGHTLY RIGHT */
+
+.bag-button:not(.in-cart):hover .add-layer {
+    transform: translateX(9px);
+}
+
+
+/* LIGHT BLUE POKES INTO LEFT SIDE DURING DEFAULT HOVER */
+
+.bag-button:not(.in-cart)::before {
+    content: "";
+
+    position: absolute;
+
+    z-index: 3;
+
+    top: 0;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+
+    background-color: var(--marshalls-light-blue);
+
+    transition:
+        width 0.25s ease;
+}
+
+
+.bag-button:not(.in-cart):hover::before {
+    width: 18px;
+}
+
+
+/* REVEALS ARROW ON HOVER */
+
+.bag-button:hover .button-arrow {
+    width: 18px;
+
+    opacity: 1;
+
+    transform: translateX(0);
+}
+
+
+/* WHEN ITEM IS IN BAG, ADD TEXT HAS SWIPED OUT RIGHT */
+
+.bag-button.in-cart .add-layer {
+    transform: translateX(100%);
+}
+
+
+/* LIGHT BLUE REMOVE TEXT SWIPES FULLY INTO BUTTON */
+
+.bag-button.in-cart .remove-layer {
+    transform: translateX(0);
+}
+
+
+/* WHEN REMOVE BUTTON IS HOVERED, CONTENT SHIFTS RIGHT */
+
+.bag-button.in-cart:hover .remove-layer {
+    transform: translateX(9px);
+}
+
+
+/* DARK BLUE POKES IN FROM LEFT WHEN REMOVE STATE IS HOVERED */
+
+.bag-button.in-cart::after {
+    content: "";
+
+    position: absolute;
+
+    z-index: 3;
+
+    top: 0;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+
+    background-color: var(--marshalls-blue);
+
+    transition:
+        width 0.25s ease;
+}
+
+
+.bag-button.in-cart:hover::after {
+    width: 18px;
+}
+
+
+/* KEEPS BUTTON WORDS ABOVE THE COLOR WIPE */
+
+.bag-button-layer {
+    z-index: 2;
+}
+
+
+/* SIX COLUMNS ON LARGE SCREENS */
+
+@media (min-width: 1201px) {
+
+    .product-grid {
+        grid-template-columns:
+            repeat(6, minmax(0, 1fr));
+    }
+
+}
+
+
+/* FOUR COLUMNS ON MEDIUM-LARGE SCREENS */
+
+@media (max-width: 1200px) {
+
+    .product-grid {
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+    }
+
+}
+
+
+/* THREE COLUMNS ON TABLET-SIZED SCREENS */
+
+@media (max-width: 900px) {
+
+    .product-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* TWO COLUMNS AT THE SMALLEST LAYOUT */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+
+    .nav-brand {
+        font-size: 24px;
+    }
+
+
+    .nav-actions {
+        gap: 12px;
+    }
+
+
+    .nav-item {
+        font-size: 11px;
+    }
+
+
+    .product-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+
+    .product-card {
+        padding: 12px;
+
+        border-radius: 18px;
+    }
+
+
+    .product-image-area {
+        height: 170px;
+    }
+
+
+    .favorite-toggle {
+        top: 12px;
+        right: 12px;
+    }
+
+}
+
+/* CENTERS THE FAVORITES AND BAG PAGE TITLES */
+
+.page-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+/* CREATES THE GRID FOR SAVED PRODUCT CARDS */
+
+.saved-product-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(200px, 240px)
+        );
+
+    justify-content: center;
+
+    gap: 30px;
+}
+
+
+/* CONTROLS SAVED CARD WIDTH */
+
+.saved-product-card {
+    width: 100%;
+}
+
+
+/* EMPTY PAGE MESSAGE */
+
+.empty-message {
+    display: none;
+
+    text-align: center;
+
+    margin-top: 60px;
+
+    font-size: 18px;
+}

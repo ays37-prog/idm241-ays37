@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Favorites</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP NAVIGATION BAR -->
+
+    <nav class="navbar">
+
+        <!-- MARSHALLS LOGO -->
+
+<a href="index.html" class="nav-brand">
+
+    <img
+        src="images/logo.png"
+        alt="Marshalls"
+        class="nav-logo"
+    >
+
+</a>
+
+        <div class="nav-actions">
+
+            <!-- FAVORITES -->
+
+            <a
+                href="favorites.html"
+                class="nav-item nav-page-button"
+                id="favoritesNavButton"
+            >
+
+                <span>FAVORITES</span>
+
+                <svg
+                    class="nav-icon nav-heart-icon"
+                    viewBox="0 0 100 90"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M50 82
+                           C44 76 12 55 7 32
+                           C3 13 16 4 30 5
+                           C40 5 47 11 50 18
+                           C53 11 60 5 70 5
+                           C84 4 97 13 93 32
+                           C88 55 56 76 50 82Z"
+                    />
+                </svg>
+
+                <span
+                    class="nav-count"
+                    id="favoritesCount"
+                >
+                    0
+                </span>
+
+            </a>
+
+
+            <!-- MY BAG -->
+
+            <a
+                href="cart.html"
+                class="nav-item nav-page-button"
+                id="cartNavButton"
+            >
+
+                <span>MY BAG</span>
+
+                <svg
+                    class="nav-icon bag-icon"
+                    viewBox="0 0 64 64"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M14 22 H50 L47 56 H17 Z"
+                    />
+
+                    <path
+                        d="M23 23 C23 12 41 12 41 23"
+                    />
+                </svg>
+
+                <span
+                    class="nav-count"
+                    id="cartCount"
+                >
+                    0
+                </span>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- FAVORITES PAGE CONTENT -->
+
+    <main class="page-content">
+
+        <h1 class="page-title">
+            MY FAVORITES
+        </h1>
+
+
+        <!-- JAVASCRIPT INSERTS FAVORITED PRODUCT CARDS INSIDE THIS -->
+
+        <section
+            class="saved-product-grid"
+            id="favoritesGrid"
+        >
+        </section>
+
+
+        <!-- ONLY APPEARS WHEN THERE ARE NO FAVORITES -->
+
+        <p
+            class="empty-message"
+            id="favoritesEmpty"
+        >
+            You haven't favorited any products yet.
+        </p>
+
+    </main>
+
+
+    <!-- THIS IS REQUIRED SO THE PAGE CAN READ LOCALSTORAGE AND BUILD THE CARDS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
