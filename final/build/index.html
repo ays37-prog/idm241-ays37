@@ -730,6 +730,472 @@
     <!-- CONNECTS JAVASCRIPT -->
     <script src="script.js"></script>
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <h1 class="page-title">
+            ORIGINAL INTERACTION:
+        </h1>
+
+    <!-- DESCRIPTION -->
+
+        <div class="centered">
+        <a href="https://www.marshalls.com/us/store/jump/product/new-arrivals/6pc-Teakwood-Utensil-Set/4000456779?colorId=NS4154737&pos=1:17&N=842114098"
+        class="blue-button"
+        target="_blank">Favoriting an Item</a>
+        </div>
+
+        <div class="grid3">
+
+
+        <!-- COLUMN 1 -->
+        <section class="blue-container">
+            <h1>1. Favorite Toggle</h1>
+            
+            <div class="white-container">
+            <h2>LOCATION</h2>
+            <ul><li>The Favorite Product Toggle is found in the top right corner of the product card.</li></ul>
+            </div>
+
+            <div class="white-container">
+            <h2>TRIGGERS</h2>
+            <ul>
+            <li>Hover ON</li>
+            <li>Hover OFF</li>
+            <li>Click ON</li>
+            <li>Click OFF</li>
+            </ul>
+            </div>
+
+
+            <!-- 1. RULES -->
+            <div class="white-container">
+                <h2>RULES</h2>
+                <br>
+
+
+                <h2>Hover ON</h2>
+                <ul>
+                <li>Cursor changes from an arrow to a pointer hand.</li>
+                <li>Circular Heart button drops a faint light blue shadow.</li>
+                </ul>
+
+
+                <h2>Hover OFF</h2>
+                <ul>
+                <li>Cursor changes from pointer hand back to the default arrow.</li>
+                <li>Faint blue shadow is removed from around the circular heart button. </li>
+                </ul>
+
+
+                <h2>Click ON</h2>
+                <ul>
+                <li>Heart icon changes from a the white/empty state to a solid blue filled state, with the blue outline.</li>
+                <li>Product undergoes one bounce animation, growing, then shrinking, then growing back to its original size.</li>
+                <li>Product changes from unfavorited to favorited in the database.</li>
+                </ul>
+
+
+                <h2>Click OFF</h2>
+                <ul>
+                <li>Heart icon undergoes a heart split animation (lasting 1 second), cracking in half with a white gap separating the left and right heart pieces. 
+                    The pieces animate outwards smoothly.</li>
+                <li>Heart icon returns to the default state as one singular unified heart piece with solid white/empty fill.</li>
+                <li>Product changes from favorited to unfavorited in the database.</li>
+                </ul>
+                </div>
+
+
+                <!-- 1. FEEDBACK -->
+                <div class="white-container">
+                <h2>FEEDBACK</h2>
+                <br>
+
+                <h2>Hover ON</h2>
+                <ul>
+                <li>Cursor changes from an arrow to a pointer hand.</li>
+                <li>Circular Heart button drops a faint light blue shadow.</li>
+                </ul>
+
+
+                <h2>Hover OFF</h2>
+                <ul>
+                <li>Cursor changes from pointer hand back to the default arrow.</li>
+                <li>Faint blue shadow is removed from around the circular heart button. </li>
+                </ul>
+
+
+                <h2>Click ON</h2>
+                <ul>
+                <li>Heart icon changes from a the white/empty state to a solid blue filled state, with the blue outline.</li>
+                <li>Product undergoes one bounce animation, growing, then shrinking, then growing back to its original size.</li>
+                </ul>
+
+
+                <h2>Click OFF</h2>
+                <ul>
+                <li>Heart icon undergoes a heart split animation (lasting 1 second), cracking in half with a white gap separating the left and right heart pieces. 
+                    The pieces animate outwards smoothly.</li>
+                <li>Heart icon returns to the default state as one singular unified heart piece with solid white/empty fill.</li>
+                </ul>
+                </div>
+
+
+                <!-- 1. LOOPS & MODES -->
+                <div class="white-container">
+                <h2>LOOPS & MODES</h2>
+                <ul>
+                <li>N/A</li>
+                </ul>
+                </div>
+                </section>
+
+
+
+
+
+        <!-- COLUMN 2 -->
+        <section class="blue-container">
+            <h1>2. Favorites Page Navigation Button</h1>
+
+            <div class="white-container">
+            <h2>LOCATION</h2>
+            <ul><li>The Favorites Page Navigation Button is found in the top navigation bar.</li></ul>
+            </div>
+
+
+            <div class="white-container">
+            <h2>TRIGGERS</h2>
+            <ul>
+            <li>Hover ON</li>
+            <li>Hover OFF</li>
+            <li>Click ON</li>
+            <li>Item Favorited / Unfavorited</li>
+            </ul>
+            </div>
+
+
+            <!-- 2. RULES -->
+            <div class="white-container">
+            <h2>RULES</h2>
+            <br>
+
+
+            <h2>Hover ON</h2>
+            <ul>
+            <li>Cursor changes from an arrow to a pointer hand.</li>
+            <li>Heart icon slightly increases in size.</li>
+            </ul>
+
+                
+            <h2>Hover OFF</h2>
+            <ul>
+            <li>Cursor changes from the pointer hand back to the default arrow.</li>
+            <li>Heart icon slightly dacreases in size.</li>
+            </ul>
+                
+
+            <h2>Click ON</h2>
+            <ul>
+            <li>Heart icon undergoes 1 bounce animation, growing in size, then shrinking, then growing back to its original size.
+            <li>Page opens to the "My Favorites" tab and displays every favorited item below in their own product card. </li>
+            </ul>
+
+
+            <h2>Item Favorited / Unfavorited</h2>
+            <ul>
+            <li>When a product is favorited, the Favorited Items counter increases by 1 integer.</li>
+            <li>When a product is favorited, the Favorited product card will be shown in the "Favorites" browser page.</li>
+            <li>When a product is unfavorited, the Favorited items counter decreases by 1 integer.</li>
+            <li>When a product is unfavorited, the Favorited poduct will no longer be shown in the "Favorites" browser page.</li>
+            </ul>
+            </div>
+
+
+            <!-- 2. FEEDBACK -->   
+            <div class="white-container">
+            <h2>FEEDBACK</h2>
+            <br>
+           
+            <h2>Hover ON</h2>
+            <ul>
+            <li>Cursor changes from an arrow to a pointer hand.</li>
+            <li>Heart icon slightly increases in size.</li>
+            </ul>
+
+                
+            <h2>Hover OFF</h2>
+            <ul>
+            <li>Cursor changes from the pointer hand back to the default arrow.</li>
+            <li>Heart icon slightly dacreases in size.</li>
+            </ul>
+                
+
+            <h2>Click ON</h2>
+            <ul>
+            <li>Heart icon undergoes 1 bounce animation, growing in size, then shrinking, then growing back to its original size.
+            <li>Page opens to the "My Favorites" tab and displays every favorited item below in their own product card. </li>
+            </ul>
+
+
+            <h2>Item Favorited / Unfavorited</h2>
+            <ul>
+            <li>When a product is favorited, the Favorited Items counter increases by 1 integer.</li>
+            <li>When a product is favorited, the Favorited product card will be shown in the "Favorites" browser page.</li>
+            <li>When a product is unfavorited, the Favorited items counter decreases by 1 integer.</li>
+            <li>When a product is unfavorited, the Favorited product will no longer be shown in the "Favorites" browser page.</li>
+            </ul>
+            </div>
+
+
+            <div class="white-container">
+            <h2>LOOPS & MODES</h2>
+            <ul>
+            <li>N/A</li>
+            </ul>
+            </div>
+        </section>
+
+
+
+<!-- COLUMN 3 -->
+        <section class="blue-container">
+            <h1>3. Add to Cart Button</h1>
+            
+            <div class="white-container">
+            <h2>LOCATION</h2>
+            <ul><li>The Add to Cart Button is found at the bottom of each product card.</li></ul>
+            </div>
+
+            <div class="white-container">
+            <h2>TRIGGERS</h2>
+            <ul>
+            <li>Hover ON</li>
+            <li>Hover OFF</li>
+            <li>Click ON</li>
+            <li>Click OFF</li>
+            </ul>
+            </div>
+
+
+            <!-- 3. RULES -->
+            <div class="white-container">
+                <h2>RULES</h2>
+                <br>
+
+
+                <h2>Hover ON</h2>
+                <ul>
+                <li>Cursor changes from an arrow to a pointer hand.</li>
+                <li>A rightwards pointing arrow is added before the text "Add to Bag".</li>
+                <li>Entire text label is swiped right slightly from its default centered position.</li>
+                <li>Light blue background peeks in from the left, moving right with the text content.</li>
+                </ul>
+
+
+                <h2>Hover OFF</h2>
+                <ul>
+                <li>Cursor changes from pointer hand back to the default arrow.</li>
+                <li>The rightwards pointing arrow is removed before "Add to Bag" label.</li>
+                <li>Entire text is swiped back left to its default centered position.</li>
+                <li>Light blue background swipes off back to the left, becoming unvisible, moving with the text content. 
+                    The button is now at its default state with a solid blue button fill and white centered text. </li>
+                </ul>
+
+
+                <h2>Click ON</h2>
+                <ul>
+                <li>Entire "Add to Bag" text swipes right and off the screen.</li>
+                <li>"Remove from Bag" text swipes in from the left to the center of the button, replacing the old text. 
+                    This text is dark blue.</li>
+                <li>Light blue background completely swipes right and fills in the entire button.</li>
+                <li>Product changes from "Not in Bag" to "Added to Bag" in database.</li>
+                </ul>
+
+
+                <h2>Click OFF</h2>
+                <ul>
+                <li>Entire "Remove from Bag" text swipes right and off the screen.</li>
+                <li>"Add to Bag" text swipes in from the left to the center of the button, replacing the old text. This text is white.</li>
+                <li>Dark blue background completely swipes right and fills in the entire button.</li>
+                <li>Product changes from "Added to Bag" to "Not in Bag" in database.</li>
+                </ul>
+                </div>
+
+
+                <!-- 3. FEEDBACK -->
+                <div class="white-container">
+                <h2>FEEDBACK</h2>
+                <br>
+
+                <h2>Hover ON</h2>
+                 <ul>
+                <li>Cursor changes from an arrow to a pointer hand.</li>
+                <li>A rightwards pointing arrow is added before the text "Add to Bag".</li>
+                <li>Entire text label is swiped right slightly from its default centered position.</li>
+                <li>Light blue background peeks in from the left, moving right with the text content.</li>
+                </ul>
+
+
+                <h2>Hover OFF</h2>
+                <ul>
+                <li>Cursor changes from pointer hand back to the default arrow.</li>
+                <li>The rightwards pointing arrow is removed before "Add to Bag" label.</li>
+                <li>Entire text is swiped back left to its default centered position.</li>
+                <li>Light blue background swipes off back to the left, becoming unvisible, moving with the text content. 
+                    The button is now at its default state with a solid blue button fill and white centered text. </li>
+                </ul>
+
+
+                <h2>Click ON</h2>
+                <ul>
+                <li>Entire "Add to Bag" text swipes right and off the screen.</li>
+                <li>"Remove from Bag" text swipes in from the left to the center of the button, replacing the old text. 
+                    This text is dark blue.</li>
+                <li>Light blue background completely swipes right and fills in the entire button.</li>
+                </ul>
+
+
+                <h2>Click OFF</h2>
+                <ul>
+                <li>Entire "Remove from Bag" text swipes right and off the screen.</li>
+                <li>"Add to Bag" text swipes in from the left to the center of the button, replacing the old text. This text is white.</li>
+                <li>Dark blue background completely swipes right and fills in the entire button.</li>
+                </ul>
+                </div>
+
+
+
+
+                <div class="white-container">
+                <h2>LOOPS & MODES</h2>
+                <ul>
+                <li>N/A</li>
+                </ul>
+                </div>
+                </section>
+
+
+
+                <!-- COLUMN 4 -->
+        <section class="blue-container">
+            <h1>4. My Bag Page Navigation Button</h1>
+
+            <div class="white-container">
+            <h2>LOCATION</h2>
+            <ul><li>The "My Bag" Page Navigation Button is found in the top navigation bar.</li></ul>
+            </div>
+
+
+            <div class="white-container">
+            <h2>TRIGGERS</h2>
+            <ul>
+            <li>Hover ON</li>
+            <li>Hover OFF</li>
+            <li>Click ON</li>
+            <li>Item Added / Removed from Bag</li>
+            </ul>
+            </div>
+
+
+            <!-- 4. RULES -->
+            <div class="white-container">
+            <h2>RULES</h2>
+            <br>
+
+
+            <h2>Hover ON</h2>
+            <ul>
+            <li>Cursor changes from an arrow to a pointer hand.</li>
+            <li>Bag icon slightly increases in size.</li>
+            </ul>
+
+                
+            <h2>Hover OFF</h2>
+            <ul>
+            <li>Cursor changes from the pointer hand back to the default arrow.</li>
+            <li>Bag icon slightly dacreases in size.</li>
+            </ul>
+                
+
+            <h2>Click ON</h2>
+            <ul>
+            <li>Bag icon undergoes 1 bounce animation, growing in size, then shrinking, then growing back to its original size.
+            <li>Page opens to the "My Bag" tab and displays every item that was added to bag below in their own product card. </li>
+            </ul>
+
+
+            <h2>Item Added / Removed from Bag</h2>
+            <ul>
+            <li>When a product is added to bag, the "My Bag" Items counter increases by 1 integer.</li>
+            <li>When a product is added to bag, it will be shown in the "My Bag" browser page.</li>
+            <li>When a product is removed from bag, the  "My Bag" items counter decreases by 1 integer.</li>
+            <li>When a product is removed from bag, it will not be shown in the "My Bag" browser page.</li>
+            </ul>
+            </div>
+
+
+            <!-- 4. FEEDBACK -->   
+            <div class="white-container">
+            <h2>FEEDBACK</h2>
+            <br>
+           
+            <h2>Hover ON</h2>
+            <ul>
+            <li>Cursor changes from an arrow to a pointer hand.</li>
+            <li>Bag icon slightly increases in size.</li>
+            </ul>
+
+                
+            <h2>Hover OFF</h2>
+            <ul>
+            <li>Cursor changes from the pointer hand back to the default arrow.</li>
+            <li>Bag icon slightly dacreases in size.</li>
+            </ul>
+                
+
+            <h2>Click ON</h2>
+            <ul>
+            <li>Bag icon undergoes 1 bounce animation, growing in size, then shrinking, then growing back to its original size.
+            <li>Page opens to the "My Bag" tab and displays every item that was added to bag below in their own product card. </li>
+            </ul>
+
+
+            <h2>Item Added / Removed from Bag</h2>
+            <ul>
+            <li>When a product is added to bag, the "My Bag" Items counter increases by 1 integer.</li>
+            <li>When a product is added to bag, it will be shown in the "My Bag" browser page.</li>
+            <li>When a product is removed from bag, the  "My Bag" items counter decreases by 1 integer.</li>
+            <li>When a product is removed from bag, it will not be shown in the "My Bag" browser page.</li>
+            </ul>
+            </div>
+
+
+            <div class="white-container">
+            <h2>LOOPS & MODES</h2>
+            <ul>
+            <li>N/A</li>
+            </ul>
+            </div>
+        </section>
+
+        </section>
+    </main>
+
+
+
+
 </body>
 
 </html>

@@ -850,3 +850,106 @@ body {
 
     font-size: 18px;
 }
+
+.grid3 {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* SMALLER SCREEN - 3 ACROSS, 1 ON BOTTOM */
+
+@media (max-width: 1250px) {
+
+    .grid3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+
+/* MEDIUM SCREEN - 2 ACROSS, 2 ROWS */
+
+@media (max-width: 950px) {
+
+    .grid3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* NARROW SCREEN - 1 ACROSS, 4 ROWS */
+
+@media (max-width: 600px) {
+
+    .grid3 {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+.blue-container {
+    background-color:var(--marshalls-blue);
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    border-radius: 20px;
+}
+
+
+.blue-container h1 {
+    font-size: 20px;
+    color: white;
+}
+
+
+.white-container {
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+    min-height: 150px;
+    border-radius: 15px;
+}
+
+.white-container h2 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+.white-container p {
+    margin-bottom: 0;
+}
+
+.centered {
+    align-content: center;
+    justify-content: center;
+}
+
+.blue-button {
+    display: block;
+    width: 190px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 24px;
+    margin: 15px auto 0 auto;
+    margin-bottom: 40px;
+    background-color: rgb(0, 64, 192);
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.blue-button:hover {
+    background-color: rgb(50, 118, 255);
+}
